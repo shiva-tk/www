@@ -79,6 +79,19 @@ li {
     margin: 0.4em 0; /* THIS is the key fix */
 }
 
+/* Publications: a bibliography with hanging [n] labels, so wrapped lines
+   align with the start of the entry rather than under the label. */
+ol.bib {
+    list-style: none;
+    padding-left: 0;
+}
+
+ol.bib li {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    column-gap: 0.6em;
+}
+
 /* Links */
 a {
     color: blue;
